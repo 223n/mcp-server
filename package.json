@@ -20,12 +20,12 @@
     "lint:ja:fix": "textlint --fix ."
   },
   "dependencies": {
-    "@modelcontextprotocol/express": "^2.0.2",
-    "@modelcontextprotocol/node": "^2.1.1",
+    "@modelcontextprotocol/express": "^2.0.3",
+    "@modelcontextprotocol/node": "^2.1.3",
     "@modelcontextprotocol/server": "^2.0.0",
-    "express": "^5.2.1",
-    "express-rate-limit": "^8.7.1",
-    "zod": "^4.6.5"
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@223n/lint-config-ja": "^2.1.1",
