@@ -29,12 +29,12 @@
   },
   "devDependencies": {
     "@223n/lint-config-ja": "^2.1.1",
-    "@modelcontextprotocol/client": "^2.3.0",
+    "@modelcontextprotocol/client": "^2.6.0",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.4",
-    "markdownlint-cli2": "^0.23.3",
+    "@types/node": "^26.6.12",
+    "markdownlint-cli2": "^0.25.0",
     "textlint": "^15.8.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "smol-toml": "^1.7.1"
